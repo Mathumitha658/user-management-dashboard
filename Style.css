@@ -1,0 +1,31 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-card, .table-card {
+  width: 600px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  transition: 0.3s;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #6c757d;
+  color: #fff;
+  transition: 0.3s;
+}
